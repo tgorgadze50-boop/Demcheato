@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "demcheat",
+  "version": "2.0.0",
+  "name": "DemCheat",
+  "description": "1-file anti-cheat test mod | PojavLauncher",
+  "authors": ["Demetre"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.demetre.cheat.DemCheat"]
+  },
+  "mixins": ["demcheat.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.16.5"
+  }
+}
