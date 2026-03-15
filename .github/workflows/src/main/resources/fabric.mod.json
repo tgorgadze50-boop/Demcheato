@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.demetre.cheat.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinPlayer",
+    "MixinLiving",
+    "MixinChat"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
